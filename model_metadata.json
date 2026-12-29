@@ -1,0 +1,26 @@
+{
+  "model_name": "neu_defect_cnn",
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "input_shape": [
+    64,
+    64,
+    1
+  ],
+  "test_accuracy": 0.8972,
+  "test_loss": 0.23,
+  "per_class_f1": {
+    "crazing": 0.9449,
+    "inclusion": 0.7961,
+    "patches": 0.9593,
+    "pitted_surface": 0.7656,
+    "rolled-in_scale": 0.96,
+    "scratches": 0.9474
+  }
+}
